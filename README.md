@@ -7,8 +7,20 @@ Repositori tugas kelompok mata kuliah **Testing dan Quality Assurance (QA) Peran
 - **Kelas / Shift:** 07TPLE001 / Reguler C
 - **Fokus Metode:** Black Box Testing (*Equivalence Partitioning*, *Boundary Value Analysis*, *Use Case Testing*) — 1 Jalur Manual (**Google Chrome**) + 1 Jalur Otomatis (**Cypress**)
 - **Acuan Standar ISO:**
-  1. **ISO/IEC/IEEE 29119-5:2024** (*Keyword-Driven Testing*)
-  2. **ISO/IEC 40500:2025** (*W3C WCAG 2.2 — Input Assistance 3.3.1–3.3.3*)
+  1. [ISO/IEC/IEEE 29119-5:2024](01-standar-ieee-iso/pdf-standar/iso-iec-ieee-29119-5-2024_compress.pdf) (*Keyword-Driven Testing*)
+  2. [ISO/IEC 40500:2025](01-standar-ieee-iso/pdf-standar/W3C_WCAG_2.2_Accessibility_2023_ISO_40500_2025.pdf) (*W3C WCAG 2.2 — Input Assistance 3.3.1–3.3.3*)
+
+---
+
+## Tautan Dokumen & Berkas Utama
+
+| Berkas / Folder | Keterangan | Tautan |
+| :--- | :--- | :--- |
+| **Laporan Dokumentasi QA Utama** | Berisi Cover, Timeline 12 Hari, & Bab I s.d. Bab IV (36 screenshot asli) | [Dokumentasi_Pengujian_QA_GOR_Permata.docx](05-laporan-akhir/Dokumentasi_Pengujian_QA_GOR_Permata.docx) |
+| **Bukti Pengujian Manual** | 36 file screenshot asli Google Chrome (`TCM-01` s.d. `TCM-14`) | [03-hasil-pengujian/manual-testing/](03-hasil-pengujian/manual-testing/) |
+| **Proyek Otomatisasi Cypress** | Setup awal Cypress (`package.json` & `package-lock.json`) | [03-hasil-pengujian/cypress-automation/](03-hasil-pengujian/cypress-automation/) |
+| **Standar Acuan ISO** | PDF resmi ISO/IEC/IEEE 29119-5:2024 & ISO/IEC 40500:2025 | [01-standar-ieee-iso/pdf-standar/](01-standar-ieee-iso/pdf-standar/) |
+| **Materi Perkuliahan** | Slide Pertemuan 1 s.d. 7 | [00-materi-perkuliahan/](00-materi-perkuliahan/) |
 
 ---
 
