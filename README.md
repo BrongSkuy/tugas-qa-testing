@@ -62,7 +62,7 @@ tugas-qa-testing/
 | **Hari 1 (28 Nov)** | Reset struktur proyek, penentuan 3 teknik Black Box & 2 standar ISO, kerangka dokumen & Bab II | Selesai |
 | **Hari 2 (29 Nov)** | Eksplorasi awal aman situs GOR Permata, profil UMKM (Bab I), Test Plan & 30 Test Case (Bab III) | Selesai |
 | **Hari 3 (30 Nov)** | Eksekusi 14 kasus uji manual Google Chrome (`TCM-01` s.d. `TCM-14`), 36 screenshot asli, & Bab IV | Selesai |
-| **Hari 4 (1 Des)** | Instalasi Cypress v16.4.0 dari awal, setup `fixtures` JSON & `commands.js` (ISO 29119-5), pengaman `cy.intercept`, Spec 1 (`TCA-01`–`TCA-08` 8/8 Pass), & Bab V.1 | Selesai |
+| **Hari 4 (1 Des)** | Instalasi Cypress v16.4.0 dari awal, setup `fixtures` JSON & `commands.js` (ISO 29119-5), pengaman `cy.intercept`, Spec 1 (`TCA-01`–`TCA-08`: 7 Pass, 1 Fail `TCA-05`), & Bab V.1 | Selesai |
 | **Hari 5–12 (2–9 Des)** | Spec Cypress 2 (`TCA-09` s.d. `TCA-16`), Bab V.2, Defect Report, Lighthouse, evaluasi ISO, jurnal SINTA, wawancara praktisi QA, & finalisasi PDF/README | Berikutnya |
 
 ### Ringkasan Hasil Pengujian Manual (Google Chrome)
@@ -72,6 +72,6 @@ tugas-qa-testing/
 - **Catatan & Temuan Kontrol Lainnya:** Petunjuk batas 10–13 digit dan tutup `00:00` belum tercantum di modal (`TCM-05`), pemesanan langsung mengunci jadwal tanpa OTP & tanpa tombol batal (`TCM-06`), serta pesan error kolom kosong belum menunjuk kolom spesifik (`TCM-07`).
 
 ### Ringkasan Hasil Awal Otomatisasi Cypress (Spec 1)
-- **Spec 1 (`01-alur-dan-tampilan.cy.js`):** **8/8 Pass** (`TCA-01` s.d. `TCA-08`) dalam 16 detik menggunakan Chrome v158, dengan `cy.intercept` aktif mencegat `POST /bookings/store` secara aman.
+- **Spec 1 (`01-alur-dan-tampilan.cy.js`):** **7 Pass, 1 Fail** (`TCA-05` gagal membuka pop-up otomatis dari Beranda — konsisten dengan temuan Manual `TCM-04`), dengan `cy.intercept` aktif mencegat `POST /bookings/store` secara aman.
 
 > *Catatan: `README.md` ini adalah versi progres Hari 1–4 dan akan diperbarui kembali saat finalisasi proyek pada Hari 12.*

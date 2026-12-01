@@ -76,16 +76,13 @@ describe("Spec 1 — Alur Utama, Tampilan, Tarif, & Pengaman Anti-Kirim (TCA-01 
         cy.get("#bookingModal").should("not.be.visible");
     });
 
-    it("TCA-05: Klik 'Ambil slot ini' dari Beranda & catat perilaku modal di /booking", () => {
+    it("TCA-05: Klik 'Ambil slot ini' dari Beranda harus langsung membuka modal booking", () => {
         cy.visit("/");
         cy.contains("a", "Ambil slot ini").click();
         cy.url().should("include", "/booking?date=");
 
-        cy.get("#bookingModal").then(($modal) => {
-            const terbukaOtomatis = $modal.is(":visible");
-            cy.log(`Temuan konsisten TCM-04: Modal terbuka otomatis? ${terbukaOtomatis}`);
-            expect(terbukaOtomatis).to.eq(false);
-        });
+        // Harapan alur cepat: modal booking langsung terbuka otomatis
+        cy.get("#bookingModal", { timeout: 3000 }).should("be.visible");
     });
 
     it("TCA-06: Cek label dan contoh format input di modal booking & halaman /login (ISO 40500 §3.3.2)", () => {
