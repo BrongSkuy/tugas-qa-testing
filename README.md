@@ -16,9 +16,10 @@ Repositori tugas kelompok mata kuliah **Testing dan Quality Assurance (QA) Peran
 
 | Berkas / Folder | Keterangan | Tautan |
 | :--- | :--- | :--- |
-| **Laporan Dokumentasi QA Utama** | Berisi Cover, Timeline 12 Hari, & Bab I s.d. Bab IV (36 screenshot asli) | [Dokumentasi_Pengujian_QA_GOR_Permata.docx](05-laporan-akhir/Dokumentasi_Pengujian_QA_GOR_Permata.docx) |
+| **Laporan Dokumentasi QA Utama** | Berisi Cover, Timeline 12 Hari, & Bab I s.d. Bab V.1 (46 screenshot asli) | [Dokumentasi_Pengujian_QA_GOR_Permata.docx](05-laporan-akhir/Dokumentasi_Pengujian_QA_GOR_Permata.docx) |
 | **Bukti Pengujian Manual** | 36 file screenshot asli Google Chrome (`TCM-01` s.d. `TCM-14`) | [03-hasil-pengujian/manual-testing/](03-hasil-pengujian/manual-testing/) |
-| **Proyek Otomatisasi Cypress** | Setup awal Cypress (`package.json` & `package-lock.json`) | [03-hasil-pengujian/cypress-automation/](03-hasil-pengujian/cypress-automation/) |
+| **Proyek Otomatisasi Cypress** | Konfigurasi, `fixtures/bookingData.json`, `support/commands.js` (`cy.intercept`), & Spec 1 (`TCA-01`–`TCA-08`) | [03-hasil-pengujian/cypress-automation/](03-hasil-pengujian/cypress-automation/) |
+| **Bukti Setup & Run Cypress** | 17 file screenshot instalasi, struktur folder, cek endpoint, & hasil Spec 1 (`CY-01` s.d. `CY-16`) | [03-hasil-pengujian/cypress-evidence/](03-hasil-pengujian/cypress-evidence/) |
 | **Standar Acuan ISO** | PDF resmi ISO/IEC/IEEE 29119-5:2024 & ISO/IEC 40500:2025 | [01-standar-ieee-iso/pdf-standar/](01-standar-ieee-iso/pdf-standar/) |
 | **Materi Perkuliahan** | Slide Pertemuan 1 s.d. 7 | [00-materi-perkuliahan/](00-materi-perkuliahan/) |
 
@@ -45,22 +46,24 @@ tugas-qa-testing/
 ├── 02-perencanaan-dan-desain-uji/       # Folder arsip desain uji tambahan (rencana & test case utama di Bab III laporan)
 ├── 03-hasil-pengujian/
 │   ├── manual-testing/                  # 36 screenshot asli hasil uji manual Google Chrome (TCM-01 s.d. TCM-14)
-│   └── cypress-automation/              # Setup proyek Cypress (package.json & package-lock.json; skrip disusun di Hari 4–5)
+│   ├── cypress-automation/              # Proyek Cypress: config, fixtures JSON, commands ISO 29119-5, & Spec 1
+│   └── cypress-evidence/                # 17 screenshot instalasi, struktur folder, cy.intercept, & hasil Spec 1
 ├── 04-wawancara-praktisi-qa/            # Folder bukti & transkrip wawancara praktisi QA (Hari 11)
 └── 05-laporan-akhir/
-    └── Dokumentasi_Pengujian_QA_GOR_Permata.docx  # Laporan utama QA (saat ini terisi Bab I s.d. Bab IV)
+    └── Dokumentasi_Pengujian_QA_GOR_Permata.docx  # Laporan utama QA (saat ini terisi Bab I s.d. Bab V.1)
 ```
 
 ---
 
-## Status Progres Saat Ini (Hari 1 s.d. Hari 3)
+## Status Progres Saat Ini (Hari 1 s.d. Hari 4)
 
 | Tahap | Ringkasan Aktivitas | Status |
 | :--- | :--- | :---: |
 | **Hari 1 (28 Nov)** | Reset struktur proyek, penentuan 3 teknik Black Box & 2 standar ISO, kerangka dokumen & Bab II | Selesai |
 | **Hari 2 (29 Nov)** | Eksplorasi awal aman situs GOR Permata, profil UMKM (Bab I), Test Plan & 30 Test Case (Bab III) | Selesai |
-| **Hari 3 (30 Nov)** | Eksekusi 14 kasus uji manual Google Chrome (`TCM-01` s.d. `TCM-14`), 36 screenshot asli, instalasi Cypress, & Bab IV | Selesai |
-| **Hari 4–12 (1–9 Des)** | Otomatisasi Cypress (`TCA-01` s.d. `TCA-16`), Defect Report, Lighthouse, evaluasi ISO, jurnal SINTA, wawancara praktisi QA, & finalisasi PDF/README | Berikutnya |
+| **Hari 3 (30 Nov)** | Eksekusi 14 kasus uji manual Google Chrome (`TCM-01` s.d. `TCM-14`), 36 screenshot asli, & Bab IV | Selesai |
+| **Hari 4 (1 Des)** | Instalasi Cypress v16.4.0 dari awal, setup `fixtures` JSON & `commands.js` (ISO 29119-5), pengaman `cy.intercept`, Spec 1 (`TCA-01`–`TCA-08` 8/8 Pass), & Bab V.1 | Selesai |
+| **Hari 5–12 (2–9 Des)** | Spec Cypress 2 (`TCA-09` s.d. `TCA-16`), Bab V.2, Defect Report, Lighthouse, evaluasi ISO, jurnal SINTA, wawancara praktisi QA, & finalisasi PDF/README | Berikutnya |
 
 ### Ringkasan Hasil Pengujian Manual (Google Chrome)
 - **Total Kasus Uji:** 14 (`TCM-01` s.d. `TCM-14`) — sesuai standar status **ISO/IEC/IEEE 29119-5:2024**:
@@ -68,4 +71,7 @@ tugas-qa-testing/
   - **2 Fail:** `TCM-04` *(tombol "Ambil slot ini" di beranda tidak otomatis membuka pop-up booking)* dan `TCM-09` *(tanggal lampau dan jam hari ini yang sudah lewat masih bisa diklik `+`)*
 - **Catatan & Temuan Kontrol Lainnya:** Petunjuk batas 10–13 digit dan tutup `00:00` belum tercantum di modal (`TCM-05`), pemesanan langsung mengunci jadwal tanpa OTP & tanpa tombol batal (`TCM-06`), serta pesan error kolom kosong belum menunjuk kolom spesifik (`TCM-07`).
 
-> *Catatan: `README.md` ini adalah versi progres Hari 1–3 dan akan diperbarui kembali saat finalisasi proyek pada Hari 12.*
+### Ringkasan Hasil Awal Otomatisasi Cypress (Spec 1)
+- **Spec 1 (`01-alur-dan-tampilan.cy.js`):** **8/8 Pass** (`TCA-01` s.d. `TCA-08`) dalam 16 detik menggunakan Chrome v158, dengan `cy.intercept` aktif mencegat `POST /bookings/store` secara aman.
+
+> *Catatan: `README.md` ini adalah versi progres Hari 1–4 dan akan diperbarui kembali saat finalisasi proyek pada Hari 12.*

@@ -1,0 +1,108 @@
+{
+    "validBooking": {
+        "name": "Uji Coba QA",
+        "phone": "080000000000",
+        "duration": "1"
+    },
+    "validWaFormats": [
+        {
+            "label": "Awalan 08 (11 digit)",
+            "phone": "08123456789"
+        },
+        {
+            "label": "Awalan 628 (12 digit)",
+            "phone": "628123456789"
+        }
+    ],
+    "emptyVariations": [
+        {
+            "label": "Nama & WA kosong",
+            "name": "",
+            "phone": ""
+        },
+        {
+            "label": "Nama terisi, WA kosong",
+            "name": "Uji Coba QA",
+            "phone": ""
+        },
+        {
+            "label": "Nama kosong, WA terisi",
+            "name": "",
+            "phone": "080000000000"
+        }
+    ],
+    "invalidWaFormats": [
+        {
+            "label": "Huruf acak",
+            "phone": "abcdef"
+        },
+        {
+            "label": "Simbol acak",
+            "phone": "@#$%^&*"
+        },
+        {
+            "label": "Telepon rumah (021)",
+            "phone": "0211234567"
+        }
+    ],
+    "bvaWa": {
+        "minReject": "081234567",
+        "minAccept": "0812345678",
+        "maxAccept": "0812345678901",
+        "maxReject": "08123456789012"
+    },
+    "bvaDurationPrices": [
+        {
+            "duration": "1",
+            "total": "Rp 40.000"
+        },
+        {
+            "duration": "2",
+            "total": "Rp 80.000"
+        },
+        {
+            "duration": "3",
+            "total": "Rp 120.000"
+        },
+        {
+            "duration": "4",
+            "total": "Rp 160.000"
+        },
+        {
+            "duration": "5",
+            "total": "Rp 200.000"
+        }
+    ],
+    "bvaClosing": {
+        "slot22Accept": {
+            "time": "22:00",
+            "duration": "2"
+        },
+        "slot22Reject": {
+            "time": "22:00",
+            "duration": "3"
+        },
+        "slot23Accept": {
+            "time": "23:00",
+            "duration": "1"
+        },
+        "slot23Reject": {
+            "time": "23:00",
+            "duration": "2"
+        }
+    },
+    "invalidLogin": {
+        "emptyBoth": {
+            "email": "",
+            "password": ""
+        },
+        "noAt": {
+            "email": "adminpermata",
+            "password": "123456"
+        },
+        "emptyPassword": {
+            "email": "adminpermata@contoh.com",
+            "password": ""
+        }
+    }
+}
