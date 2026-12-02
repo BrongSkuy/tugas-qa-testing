@@ -27,8 +27,11 @@ Cypress.Commands.add("isiFormBooking", (nama, wa, durasi = "1") => {
 // 4. Keyword: Klik Booking Sekarang, cek alert peringatan, lalu tutup modal
 Cypress.Commands.add("cekPeringatanDanTutup", (teksDiharapkan) => {
     let pesanAlert = "";
-    cy.once("window:alert", (msg) => {
-        pesanAlert = msg;
+    cy.then(() => {
+        pesanAlert = "";
+        cy.once("window:alert", (msg) => {
+            pesanAlert = msg;
+        });
     });
 
     cy.get("#btnSubmit").click();
