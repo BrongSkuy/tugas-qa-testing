@@ -65,7 +65,7 @@ tugas-qa-testing/
 | **Hari 4 (1 Des)** | Instalasi Cypress v16.4.0 dari awal, setup `fixtures` JSON & `commands.js` (ISO 29119-5), pengaman `cy.intercept`, Spec 1 (`TCA-01`–`TCA-08`: 7 Pass, 1 Fail `TCA-05`), & Bab V.1 | Selesai |
 | **Hari 5 (2 Des)** | Pembuatan & eksekusi Spec 2 (`02-validasi-dan-batas.cy.js`, `TCA-09`–`TCA-16`: 7 Pass, 1 Fail `TCA-14`), bukti `CY-17`–`CY-24`, & Bab V.2 lengkap | Selesai |
 | **Hari 6 (3 Des)** | Verifikasi ulang penuh Cypress (`CY-25` & `CY-26`: 14 Pass, 2 Fail konsisten) & penyusunan Bab VI.1 (*Incident / Defect Report*: `DEF-01` s.d. `DEF-07`) | Selesai |
-| **Hari 7–12 (4–9 Des)** | Review draf Bab I–VI.1, Chrome Lighthouse (`Bab VI.2`), evaluasi ISO (`Bab VI.3`), jurnal SINTA (`Bab II.4`), wawancara praktisi QA (`Bab VII`), & finalisasi PDF/README | Berikutnya |
+| **Hari 7–12 (4–9 Des)** | Diagram *Testing Flow* (`Gambar 3.1`) & review draf Bab I–VI.1, uji performa ekstensi Chrome Lighthouse (`Bab VI.2`), evaluasi ISO (`Bab VI.3`), jurnal SINTA (`Bab II.4`), wawancara praktisi QA (`Bab VII`), & finalisasi PDF/README | Berikutnya |
 
 ### Ringkasan Hasil Pengujian Manual (Google Chrome)
 - **Total Kasus Uji:** 14 (`TCM-01` s.d. `TCM-14`) — sesuai standar status **ISO/IEC/IEEE 29119-5:2024**:
