@@ -56,6 +56,14 @@ tugas-qa-testing/
 
 ---
 
+## Diagram Alur Pengujian (*Testing Flow*)
+
+Berikut alur kerja pengujian QA kelompok kami dari tahap eksplorasi, perancangan 30 kasus uji, eksekusi paralel Manual (Google Chrome) dan Otomatis (Cypress dengan pengaman `cy.intercept`), verifikasi ulang, hingga penyusunan *Defect Report*, uji performa Lighthouse, evaluasi ISO, dan wawancara praktisi QA:
+
+![Diagram Alur Pengujian QA (Testing Flow) Portal Booking GOR Permata](02-perencanaan-dan-desain-uji/diagram_testing_flow_gor_permata.png)
+
+---
+
 ## Status Progres Saat Ini (Hari 1 s.d. Hari 7 — Minggu 1 Selesai)
 
 | Tahap | Ringkasan Aktivitas | Status |
