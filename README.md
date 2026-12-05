@@ -26,7 +26,7 @@ Repositori tugas kelompok mata kuliah **Testing dan Quality Assurance (QA) Peran
 
 ---
 
-## Anggota Kelompok QA
+## Anggota Kelompok QA.
 
 | No | Nama Lengkap | NIM | Peran / Tugas |
 | :-: | :--- | :---: | :--- |
