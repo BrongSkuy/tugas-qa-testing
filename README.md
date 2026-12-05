@@ -12,7 +12,7 @@ Repositori tugas kelompok mata kuliah **Testing dan Quality Assurance (QA) Peran
 
 ---
 
-## Tautan Dokumen & Berkas Utama
+## Tautan Dokumen & Berkas Utama.
 
 | Berkas / Folder | Keterangan | Tautan |
 | :--- | :--- | :--- |
