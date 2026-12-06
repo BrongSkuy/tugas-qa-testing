@@ -98,11 +98,11 @@ Berikut alur kerja pengujian QA kelompok kami dari tahap eksplorasi, perancangan
 - **5 Temuan Kontrol, Kegunaan (ISO 40500), & Tampilan:** `DEF-03` *(Dampak Tinggi — kunci jadwal tanpa OTP, nomor fiktif `0800`, tanpa tombol batal)*, `DEF-04` *(Dampak Sedang — petunjuk 10–13 digit & tutup 00:00)*, `DEF-05` *(Dampak Sedang — pesan error kolom kosong belum menunjuk kolom spesifik)*, `DEF-06` *(Dampak Rendah — nama panjang terpotong di tabel)*, dan `DEF-07` *(Dampak Rendah — perbedaan istilah "Standard INT" vs "karpet standar BWF" & teks bawah agak redup)*.
 
 ### Ringkasan Hasil Uji Performa Multi-Pengguna — Bab VI.2 (`Grafana k6 v2.4.0`)
-- **Desain Uji Aman (*Read-Only*):** 3 tahap bertingkat (`25`, `50`, & `100` pengguna virtual, tepat 1 putaran baca `GET /` & `GET /booking` per pengguna = **175 iterasi selesai, 0 terpotong, 350 permintaan**, tanpa `POST /bookings/store`). Syarat lulus (*thresholds*): gagal `< 5%` dan waktu `p(95) < 5 detik`.
+- **Desain Uji Aman (*Read-Only*):** 3 tahap bertingkat (`25`, `50`, & `100` pengguna simulasi, tepat 1 putaran baca `GET /` & `GET /booking` per pengguna = **175 putaran selesai penuh, 0 terpotong, 350 permintaan**, tanpa `POST /bookings/store`). Syarat lulus (*thresholds*): gagal `< 5%` dan waktu muat 95% pengunjung tercepat (`p95`) `< 5 detik`.
 - **Hasil per Tahap Beban:**
-  - **25 User (50 permintaan):** `45/50` sukses (**90,0%**), `5` gagal, rata-rata `7,17 dtk`, `p(95) = 14,75 dtk` — **Fail** *(mendekati batas kapasitas)*.
-  - **50 User (100 permintaan):** `41/100` sukses (**41,0%**), `59` gagal, rata-rata `7,54 dtk`, `p(95) = 15,00 dtk` — **Fail** *(mulai banyak timeout)*.
-  - **100 User (200 permintaan):** `41/200` sukses (**20,5%**), `159` gagal, rata-rata `8,09 dtk`, `p(95) = 15,00 dtk` — **Fail** *(server kewalahan)*.
-- **Temuan Utama:** Kapasitas antrean server shared hosting tertahan pada kisaran **41–45 permintaan per gelombang**, dengan halaman Jadwal (`/booking`, sukses **16,6%**) menjadi titik beban terberat dibanding Beranda (`/`, sukses **56,0%**).
+  - **25 User (50 permintaan):** `45/50` sukses (**90,0%**), `5` gagal, rata-rata `7,17 dtk`, 95% tercepat `14,75 dtk` — **Fail** *(mendekati batas kapasitas)*.
+  - **50 User (100 permintaan):** `41/100` sukses (**41,0%**), `59` gagal, rata-rata `7,54 dtk`, 95% tercepat `15,00 dtk` — **Fail** *(mulai banyak timeout)*.
+  - **100 User (200 permintaan):** `41/200` sukses (**20,5%**), `159` gagal, rata-rata `8,09 dtk`, 95% tercepat `15,00 dtk` — **Fail** *(server kewalahan)*.
+- **Kesimpulan & Kesesuaian Standar:** Website dinyatakan **belum lulus (Fail)** untuk beban ramai 25–100 pengguna serentak (batas antrean *shared hosting* tertahan di **41–45 permintaan per gelombang**, dengan halaman Jadwal `/booking` sukses **16,6%** dibanding Beranda `/` **56,0%**). Prosedur pengujiannya sudah sesuai dengan **ISTQB CTFL v4.0.1 (2024)** (selaras **ISO/IEC 25010:2023**) & **ISO/IEC/IEEE 29119-5:2024**.
 
 > *Catatan: `README.md` ini adalah versi progres Hari 1–8 dan akan diperbarui kembali saat finalisasi proyek pada Hari 12.*
