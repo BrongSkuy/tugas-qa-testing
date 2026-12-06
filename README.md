@@ -5,28 +5,30 @@ Repositori tugas kelompok mata kuliah **Testing dan Quality Assurance (QA) Peran
 - **Objek UMKM:** GOR Permata Badminton Hall — https://www.gorpermatabadminton.com/
 - **Dosen Pengampu:** Asep Erlan Maulana, S.Kom., M.Kom
 - **Kelas / Shift:** 07TPLE001 / Reguler C
-- **Fokus Metode:** Black Box Testing (*Equivalence Partitioning*, *Boundary Value Analysis*, *Use Case Testing*) — 1 Jalur Manual (**Google Chrome**) + 1 Jalur Otomatis (**Cypress**)
-- **Acuan Standar ISO:**
+- **Fokus Metode:** Black Box Testing (*Equivalence Partitioning*, *Boundary Value Analysis*, *Use Case Testing*) — 1 Jalur Manual (**Google Chrome**) + 1 Jalur Otomatis (**Cypress**) + Uji Performa Multi-Pengguna (**Grafana k6**)
+- **Acuan Standar Internasional (>= 2022):**
   1. [ISO/IEC/IEEE 29119-5:2024](01-standar-ieee-iso/pdf-standar/iso-iec-ieee-29119-5-2024_compress.pdf) (*Keyword-Driven Testing*)
   2. [ISO/IEC 40500:2025](01-standar-ieee-iso/pdf-standar/W3C_WCAG_2.2_Accessibility_2023_ISO_40500_2025.pdf) (*W3C WCAG 2.2 — Input Assistance 3.3.1–3.3.3*)
+  3. [ISTQB CTFL Syllabus v4.0.1 (2024)](01-standar-ieee-iso/pdf-standar/ISTQB_CTFL_Syllabus_v4.0.1_2024.pdf) (*Non-functional & Performance Testing — selaras ISO/IEC 25010:2023 & ISO/IEC/IEEE 29119-1:2022*)
 
 ---
 
-## Tautan Dokumen & Berkas Utama.
+## Tautan Dokumen & Berkas Utama
 
 | Berkas / Folder | Keterangan | Tautan |
 | :--- | :--- | :--- |
-| **Laporan Dokumentasi QA Utama** | Berisi Cover, Timeline 12 Hari, & draf final Bab I s.d. Bab VI.1 (64 gambar: 1 diagram & 63 screenshot asli) | [Dokumentasi_Pengujian_QA_GOR_Permata.docx](05-laporan-akhir/Dokumentasi_Pengujian_QA_GOR_Permata.docx) |
-| **Diagram Alur Pengujian (*Testing Flow*)** | Flowchart monokrom standar alur kerja QA Manual & Cypress (`Gambar 3.1`) | [diagram_testing_flow_gor_permata.png](02-perencanaan-dan-desain-uji/diagram_testing_flow_gor_permata.png) |
+| **Laporan Dokumentasi QA Utama** | Berisi Cover berlogo UNPAM, Timeline 12 Hari, & draf lengkap Bab I s.d. Bab VI.2 (Times New Roman monokrom, 71 gambar termasuk diagram, grafik k6, & screenshot asli) | [Dokumentasi_Pengujian_QA_GOR_Permata.docx](05-laporan-akhir/Dokumentasi_Pengujian_QA_GOR_Permata.docx) |
+| **Diagram Alur Pengujian (*Testing Flow*)** | Flowchart monokrom standar alur kerja QA Manual, Cypress, & Grafana k6 (`Gambar 3.1`) | [diagram_testing_flow_gor_permata.png](02-perencanaan-dan-desain-uji/diagram_testing_flow_gor_permata.png) |
 | **Bukti Pengujian Manual** | 36 file screenshot asli Google Chrome (`TCM-01` s.d. `TCM-14`) | [03-hasil-pengujian/manual-testing/](03-hasil-pengujian/manual-testing/) |
 | **Proyek Otomatisasi Cypress** | Konfigurasi, `fixtures/bookingData.json`, `support/commands.js` (`cy.intercept`), Spec 1 (`TCA-01`–`TCA-08`), & Spec 2 (`TCA-09`–`TCA-16`) | [03-hasil-pengujian/cypress-automation/](03-hasil-pengujian/cypress-automation/) |
 | **Bukti Setup & Run Cypress** | 27 file screenshot instalasi, struktur folder, cek alamat kirim form, hasil Spec 1–2, & verifikasi ulang (`CY-01` s.d. `CY-26`) | [03-hasil-pengujian/cypress-evidence/](03-hasil-pengujian/cypress-evidence/) |
-| **Standar Acuan ISO** | PDF resmi ISO/IEC/IEEE 29119-5:2024 & ISO/IEC 40500:2025 | [01-standar-ieee-iso/pdf-standar/](01-standar-ieee-iso/pdf-standar/) |
+| **Uji Performa Multi-Pengguna (Grafana k6)** | Skrip aman read-only (`load-test-gor.js`), data metrik mentah (`hasil-ringkasan-k6.json`), & 6 file bukti (`K6-01` s.d. `K6-06`) untuk 25, 50, & 100 pengguna | [03-hasil-pengujian/k6-performance/](03-hasil-pengujian/k6-performance/) |
+| **Standar Acuan Internasional** | 3 PDF resmi: ISO/IEC/IEEE 29119-5:2024, ISO/IEC 40500:2025, & ISTQB CTFL Syllabus v4.0.1 (2024) | [01-standar-ieee-iso/pdf-standar/](01-standar-ieee-iso/pdf-standar/) |
 | **Materi Perkuliahan** | Slide Pertemuan 1 s.d. 7 | [00-materi-perkuliahan/](00-materi-perkuliahan/) |
 
 ---
 
-## Anggota Kelompok QA.
+## Anggota Kelompok QA
 
 | No | Nama Lengkap | NIM | Peran / Tugas |
 | :-: | :--- | :---: | :--- |
@@ -43,39 +45,41 @@ Repositori tugas kelompok mata kuliah **Testing dan Quality Assurance (QA) Peran
 tugas-qa-testing/
 ├── 00-materi-perkuliahan/               # Slide materi perkuliahan Pertemuan 1–7
 ├── 01-standar-ieee-iso/
-│   └── pdf-standar/                     # 2 file PDF resmi ISO 29119-5:2024 & ISO 40500:2025
+│   └── pdf-standar/                     # 3 PDF resmi: ISO 29119-5:2024, ISO 40500:2025, & ISTQB CTFL v4.0.1 (2024)
 ├── 02-perencanaan-dan-desain-uji/       # Diagram Alur Pengujian QA (diagram_testing_flow_gor_permata.png)
 ├── 03-hasil-pengujian/
 │   ├── manual-testing/                  # 36 screenshot asli hasil uji manual Google Chrome (TCM-01 s.d. TCM-14)
 │   ├── cypress-automation/              # Proyek Cypress: config, fixtures JSON, commands ISO 29119-5, Spec 1 & Spec 2
-│   └── cypress-evidence/                # 27 screenshot instalasi, struktur folder, cy.intercept, Spec 1–2, & verifikasi ulang
+│   ├── cypress-evidence/                # 27 screenshot instalasi, struktur folder, cy.intercept, Spec 1–2, & verifikasi ulang
+│   └── k6-performance/                  # Skrip Grafana k6 (25/50/100 user), JSON metrik mentah, & 6 bukti (K6-01 s.d. K6-06)
 ├── 04-wawancara-praktisi-qa/            # Folder bukti & transkrip wawancara praktisi QA (Hari 11)
 └── 05-laporan-akhir/
-    └── Dokumentasi_Pengujian_QA_GOR_Permata.docx  # Laporan utama QA (draf final Bab I s.d. Bab VI.1)
+    └── Dokumentasi_Pengujian_QA_GOR_Permata.docx  # Laporan utama QA (draf lengkap Bab I s.d. Bab VI.2)
 ```
 
 ---
 
 ## Diagram Alur Pengujian (*Testing Flow*)
 
-Berikut alur kerja pengujian QA kelompok kami dari tahap eksplorasi, perancangan 30 kasus uji, eksekusi paralel Manual (Google Chrome) dan Otomatis (Cypress dengan pengaman `cy.intercept`), verifikasi ulang, hingga penyusunan *Defect Report*, uji performa Lighthouse, evaluasi ISO, dan wawancara praktisi QA:
+Berikut alur kerja pengujian QA kelompok kami dari tahap eksplorasi, perancangan 30 kasus uji, eksekusi paralel Manual (Google Chrome) dan Otomatis (Cypress dengan pengaman `cy.intercept`), verifikasi ulang, hingga penyusunan *Defect Report*, uji performa multi-pengguna Grafana k6, evaluasi ISO, dan wawancara praktisi QA:
 
 ![Diagram Alur Pengujian QA (Testing Flow) Portal Booking GOR Permata](02-perencanaan-dan-desain-uji/diagram_testing_flow_gor_permata.png)
 
 ---
 
-## Status Progres Saat Ini (Hari 1 s.d. Hari 7 — Minggu 1 Selesai)
+## Status Progres Saat Ini (Hari 1 s.d. Hari 8 Selesai)
 
 | Tahap | Ringkasan Aktivitas | Status |
 | :--- | :--- | :---: |
-| **Hari 1 (28 Nov)** | Reset struktur proyek, penentuan 3 teknik Black Box & 2 standar ISO, kerangka dokumen & Bab II | Selesai |
+| **Hari 1 (28 Nov)** | Reset struktur proyek, penentuan 3 teknik Black Box & acuan ISO, kerangka dokumen & Bab II | Selesai |
 | **Hari 2 (29 Nov)** | Eksplorasi awal aman situs GOR Permata, profil UMKM (Bab I), Test Plan & 30 Test Case (Bab III) | Selesai |
 | **Hari 3 (30 Nov)** | Eksekusi 14 kasus uji manual Google Chrome (`TCM-01` s.d. `TCM-14`), 36 screenshot asli, & Bab IV | Selesai |
 | **Hari 4 (1 Des)** | Instalasi Cypress v16.4.0 dari awal, setup `fixtures` JSON & `commands.js` (ISO 29119-5), pengaman `cy.intercept`, Spec 1 (`TCA-01`–`TCA-08`: 7 Pass, 1 Fail `TCA-05`), & Bab V.1 | Selesai |
 | **Hari 5 (2 Des)** | Pembuatan & eksekusi Spec 2 (`02-validasi-dan-batas.cy.js`, `TCA-09`–`TCA-16`: 7 Pass, 1 Fail `TCA-14`), bukti `CY-17`–`CY-24`, & Bab V.2 lengkap | Selesai |
 | **Hari 6 (3 Des)** | Verifikasi ulang penuh Cypress (`CY-25` & `CY-26`: 14 Pass, 2 Fail konsisten) & penyusunan Bab VI.1 (*Incident / Defect Report*: `DEF-01` s.d. `DEF-07`) | Selesai |
-| **Hari 7 (4 Des)** | Tambah Diagram *Testing Flow* hitam-putih (`Gambar 3.1`) di Bab III.1, audit penuh & naturalisasi bahasa, serta finalisasi draf Bab I–VI.1 | Selesai |
-| **Hari 8–12 (5–9 Des)** | Uji performa ekstensi Chrome Lighthouse (`Bab VI.2`), evaluasi ISO (`Bab VI.3`), jurnal SINTA (`Bab II.4`), wawancara praktisi QA (`Bab VII`), & finalisasi PDF/README | Berikutnya |
+| **Hari 7 (4 Des)** | Tambah Diagram *Testing Flow* hitam-putih (`Gambar 3.1`) di Bab III.1, standarisasi penuh Times New Roman monokrom + Logo UNPAM di Cover, serta finalisasi draf Bab I–VI.1 | Selesai |
+| **Hari 8 (5 Des)** | Instalasi **Grafana k6 v2.4.0**, uji performa multi-pengguna aman read-only (**25, 50, & 100 user** = 350 permintaan `GET`), tambah PDF **ISTQB CTFL v4.0.1 (2024)**, grafik perbandingan `K6-06`, & penyusunan **Bab VI.2** | Selesai |
+| **Hari 9–12 (6–9 Des)** | Evaluasi mutu standar ISO (`Bab VI.3`), referensi jurnal SINTA (`Bab II.4`), wawancara praktisi QA (`Bab VII`), & finalisasi PDF/README | Berikutnya |
 
 ### Ringkasan Hasil Pengujian Manual (Google Chrome)
 - **Total Kasus Uji:** 14 (`TCM-01` s.d. `TCM-14`) — sesuai standar status **ISO/IEC/IEEE 29119-5:2024**:
@@ -93,4 +97,12 @@ Berikut alur kerja pengujian QA kelompok kami dari tahap eksplorasi, perancangan
 - **2 Bug Fungsional (`Fail` — terverifikasi ulang 3 Des 2026):** `DEF-01` *(Dampak Tinggi — tanggal lampau & jam lewat masih punya tombol `+` aktif)* dan `DEF-02` *(Dampak Sedang — tombol "Ambil slot ini" di Beranda tidak otomatis membuka pop-up booking)*.
 - **5 Temuan Kontrol, Kegunaan (ISO 40500), & Tampilan:** `DEF-03` *(Dampak Tinggi — kunci jadwal tanpa OTP, nomor fiktif `0800`, tanpa tombol batal)*, `DEF-04` *(Dampak Sedang — petunjuk 10–13 digit & tutup 00:00)*, `DEF-05` *(Dampak Sedang — pesan error kolom kosong belum menunjuk kolom spesifik)*, `DEF-06` *(Dampak Rendah — nama panjang terpotong di tabel)*, dan `DEF-07` *(Dampak Rendah — perbedaan istilah "Standard INT" vs "karpet standar BWF" & teks bawah agak redup)*.
 
-> *Catatan: `README.md` ini adalah versi progres Hari 1–7 (Minggu 1 selesai) dan akan diperbarui kembali saat finalisasi proyek pada Hari 12.*
+### Ringkasan Hasil Uji Performa Multi-Pengguna — Bab VI.2 (`Grafana k6 v2.4.0`)
+- **Desain Uji Aman (*Read-Only*):** 3 tahap bertingkat (`25`, `50`, & `100` pengguna virtual, tepat 1 putaran baca `GET /` & `GET /booking` per pengguna = **175 iterasi selesai, 0 terpotong, 350 permintaan**, tanpa `POST /bookings/store`). Syarat lulus (*thresholds*): gagal `< 5%` dan waktu `p(95) < 5 detik`.
+- **Hasil per Tahap Beban:**
+  - **25 User (50 permintaan):** `45/50` sukses (**90,0%**), `5` gagal, rata-rata `7,17 dtk`, `p(95) = 14,75 dtk` — **Fail** *(mendekati batas kapasitas)*.
+  - **50 User (100 permintaan):** `41/100` sukses (**41,0%**), `59` gagal, rata-rata `7,54 dtk`, `p(95) = 15,00 dtk` — **Fail** *(mulai banyak timeout)*.
+  - **100 User (200 permintaan):** `41/200` sukses (**20,5%**), `159` gagal, rata-rata `8,09 dtk`, `p(95) = 15,00 dtk` — **Fail** *(server kewalahan)*.
+- **Temuan Utama:** Kapasitas antrean server shared hosting tertahan pada kisaran **41–45 permintaan per gelombang**, dengan halaman Jadwal (`/booking`, sukses **16,6%**) menjadi titik beban terberat dibanding Beranda (`/`, sukses **56,0%**).
+
+> *Catatan: `README.md` ini adalah versi progres Hari 1–8 dan akan diperbarui kembali saat finalisasi proyek pada Hari 12.*

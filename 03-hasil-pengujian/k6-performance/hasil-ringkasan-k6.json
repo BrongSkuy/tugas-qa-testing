@@ -1,0 +1,193 @@
+{
+    "metrics": {
+        "checks": {
+            "passes": 254,
+            "fails": 446,
+            "value": 0.3628571428571429
+        },
+        "iteration_duration": {
+            "avg": 18733.72994285714,
+            "min": 5419.0148,
+            "med": 19032.4068,
+            "max": 19939.007,
+            "p(90)": 19824.4941,
+            "p(95)": 19926.57572
+        },
+        "durasi_50_user": {
+            "min": 71.9953,
+            "med": 1173.56535,
+            "max": 15001.6241,
+            "p(90)": 15000.72919,
+            "p(95)": 15000.8671,
+            "avg": 7537.051073000001
+        },
+        "http_req_tls_handshaking": {
+            "min": 0,
+            "med": 6.0454,
+            "max": 132.1208,
+            "p(90)": 120.1595,
+            "p(95)": 124.628005,
+            "avg": 42.81365714285712
+        },
+        "data_received": {
+            "count": 22685538,
+            "rate": 222535.70646649433
+        },
+        "http_req_duration": {
+            "p(90)": 15000.70832,
+            "p(95)": 15000.8671,
+            "avg": 7799.811216000001,
+            "min": 71.9953,
+            "med": 1787.4094,
+            "max": 15001.7527,
+            "thresholds": {
+                "p(95)<5000": true
+            }
+        },
+        "iterations": {
+            "count": 175,
+            "rate": 1.7166773224261425
+        },
+        "data_sent": {
+            "count": 537927,
+            "rate": 5276.840468689872
+        },
+        "durasi_25_user": {
+            "med": 4503.493200000001,
+            "max": 14889.1956,
+            "p(90)": 14644.88979,
+            "p(95)": 14748.430795,
+            "avg": 7173.655265999999,
+            "min": 87.5555
+        },
+        "sukses_100_user": {
+            "fails": 159,
+            "passes": 41,
+            "value": 0.205
+        },
+        "http_req_receiving": {
+            "avg": 13.74259371428572,
+            "min": 0,
+            "med": 1.9722499999999998,
+            "max": 327.1644,
+            "p(90)": 24.847150000000003,
+            "p(95)": 38.92557
+        },
+        "sukses_50_user": {
+            "passes": 41,
+            "fails": 59,
+            "value": 0.41
+        },
+        "http_req_duration{expected_response:true}": {
+            "med": 1152.6547,
+            "max": 14889.1956,
+            "p(90)": 14463.543740000001,
+            "p(95)": 14631.89182,
+            "avg": 3713.7029842519705,
+            "min": 71.9953
+        },
+        "http_req_blocked": {
+            "avg": 66.21777399999999,
+            "min": 0,
+            "med": 19.9774,
+            "max": 1027.6235,
+            "p(90)": 145.35079000000002,
+            "p(95)": 247.25314500000002
+        },
+        "vus_max": {
+            "value": 150,
+            "min": 150,
+            "max": 150
+        },
+        "http_reqs": {
+            "count": 350,
+            "rate": 3.433354644852285
+        },
+        "http_req_connecting": {
+            "p(90)": 17.4587,
+            "p(95)": 21.3935,
+            "avg": 9.556132857142861,
+            "min": 0,
+            "med": 2.70615,
+            "max": 1015.5327
+        },
+        "sukses_25_user": {
+            "passes": 45,
+            "fails": 5,
+            "value": 0.9
+        },
+        "vus": {
+            "value": 72,
+            "min": 0,
+            "max": 100
+        },
+        "http_req_sending": {
+            "min": 0,
+            "med": 0,
+            "max": 1.3339,
+            "p(90)": 0.3494000000000018,
+            "p(95)": 0.57326,
+            "avg": 0.06508457142857145
+        },
+        "http_req_waiting": {
+            "med": 1784.49255,
+            "max": 15001.7527,
+            "p(90)": 15000.62046,
+            "p(95)": 15000.752935,
+            "avg": 7786.0035377142885,
+            "min": 53.0415
+        },
+        "durasi_100_user": {
+            "med": 8220.137750000002,
+            "max": 15001.7527,
+            "p(90)": 15000.7167,
+            "p(95)": 15001.02429,
+            "avg": 8087.730274999997,
+            "min": 73.5622
+        },
+        "http_req_failed": {
+            "fails": 127,
+            "passes": 223,
+            "thresholds": {
+                "rate<0.05": true
+            },
+            "value": 0.6371428571428571
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "Beranda status 200 OK": {
+                "name": "Beranda status 200 OK",
+                "path": "::Beranda status 200 OK",
+                "id": "873ddc20a023e6788fe568a818dc8d16",
+                "passes": 98,
+                "fails": 77
+            },
+            "Beranda memuat teks GOR Permata": {
+                "id": "43b67e2608b12c9f52c6f7a341dee892",
+                "passes": 98,
+                "fails": 77,
+                "name": "Beranda memuat teks GOR Permata",
+                "path": "::Beranda memuat teks GOR Permata"
+            },
+            "Jadwal /booking status 200 OK": {
+                "passes": 29,
+                "fails": 146,
+                "name": "Jadwal /booking status 200 OK",
+                "path": "::Jadwal /booking status 200 OK",
+                "id": "a2bbffb883fa19d2c2bb3a8c1d3c420b"
+            },
+            "Jadwal memuat tabel slot": {
+                "name": "Jadwal memuat tabel slot",
+                "path": "::Jadwal memuat tabel slot",
+                "id": "7baf09a8378a7294c8473f99accbc6c3",
+                "passes": 29,
+                "fails": 146
+            }
+        }
+    }
+}
