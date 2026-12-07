@@ -17,7 +17,7 @@ Repositori tugas kelompok mata kuliah **Testing dan Quality Assurance (QA) Peran
 
 | Berkas / Folder | Keterangan | Tautan |
 | :--- | :--- | :--- |
-| **Laporan Dokumentasi QA Utama** | Berisi Cover berlogo UNPAM, Timeline 12 Hari, & draf lengkap Bab I s.d. Bab VI tuntas (51 halaman, Times New Roman monokrom, 71 gambar) | [Dokumentasi_Pengujian_QA_GOR_Permata.docx](05-laporan-akhir/Dokumentasi_Pengujian_QA_GOR_Permata.docx) |
+| **Laporan Dokumentasi QA Utama** | Berisi Cover berlogo UNPAM, Timeline 12 Hari, & draf lengkap Bab I s.d. Bab VI tuntas + Kajian 6 Jurnal SINTA 2–3 di Bab II.4 (52 halaman, Times New Roman monokrom, 71 gambar) | [Dokumentasi_Pengujian_QA_GOR_Permata.docx](05-laporan-akhir/Dokumentasi_Pengujian_QA_GOR_Permata.docx) |
 | **Diagram Alur Pengujian (*Testing Flow*)** | Flowchart monokrom standar alur kerja QA Manual, Cypress, & Grafana k6 (`Gambar 3.1`) | [diagram_testing_flow_gor_permata.png](02-perencanaan-dan-desain-uji/diagram_testing_flow_gor_permata.png) |
 | **Bukti Pengujian Manual** | 36 file screenshot asli Google Chrome (`TCM-01` s.d. `TCM-14`) | [03-hasil-pengujian/manual-testing/](03-hasil-pengujian/manual-testing/) |
 | **Proyek Otomatisasi Cypress** | Konfigurasi, `fixtures/bookingData.json`, `support/commands.js` (`cy.intercept`), Spec 1 (`TCA-01`–`TCA-08`), & Spec 2 (`TCA-09`–`TCA-16`) | [03-hasil-pengujian/cypress-automation/](03-hasil-pengujian/cypress-automation/) |
@@ -67,7 +67,7 @@ Berikut alur kerja pengujian QA kelompok kami dari tahap eksplorasi, perancangan
 
 ---
 
-## Status Progres Saat Ini (Hari 1 s.d. Hari 9 — Bab I s.d. Bab VI Tuntas)
+## Status Progres Saat Ini (Hari 1 s.d. Hari 10 — Bab I s.d. Bab VI & Jurnal SINTA 2–3 Tuntas)
 
 | Tahap | Ringkasan Aktivitas | Status |
 | :--- | :--- | :---: |
@@ -80,7 +80,8 @@ Berikut alur kerja pengujian QA kelompok kami dari tahap eksplorasi, perancangan
 | **Hari 7 (4 Des)** | Tambah Diagram *Testing Flow* hitam-putih (`Gambar 3.1`) di Bab III.1, standarisasi penuh Times New Roman monokrom + Logo UNPAM di Cover, serta finalisasi draf Bab I–VI.1 | Selesai |
 | **Hari 8 (5 Des)** | Instalasi **Grafana k6 v2.4.0**, uji performa multi-pengguna aman read-only (**25, 50, & 100 user** = 350 permintaan `GET`), tambah PDF **ISTQB CTFL v4.0.1 (2024)**, grafik perbandingan `K6-06`, & penyusunan **Bab VI.2** | Selesai |
 | **Hari 9 (6 Des)** | Evaluasi mutu menyeluruh berdasarkan 3 standar internasional (`ISO 29119-5:2024`, `ISO 40500:2025`, & `ISTQB v4.0.1 / ISO 25010:2023`) serta peta rekomendasi perbaikan Prioritas 1–3 untuk UMKM (**Bab VI.3**) | Selesai |
-| **Hari 10–12 (7–9 Des)** | Referensi jurnal ilmiah SINTA 1–3 (`Bab II.4`), wawancara praktisi QA (`Bab VII`), & finalisasi Daftar Isi, Bab VIII Penutup, PDF Final, & `README.md` | Berikutnya |
+| **Hari 10 (7 Des)** | Pencarian, verifikasi DOI/akreditasi, dan penyusunan kajian **6 jurnal ilmiah terakreditasi SINTA 2–3 (2024–2026)** pendukung EP, BVA, Use Case/E2E, Cypress, Grafana k6 Laravel, & WCAG 2.2 beserta Daftar Pustaka APA 7 (**Bab II.4**) | Selesai |
+| **Hari 11–12 (8–9 Des)** | Wawancara praktisi QA (`Bab VII`) & finalisasi Daftar Isi, Bab VIII Penutup, PDF Final, & `README.md` | Berikutnya |
 
 ### Ringkasan Hasil Pengujian Manual (Google Chrome)
 - **Total Kasus Uji:** 14 (`TCM-01` s.d. `TCM-14`) — sesuai standar status **ISO/IEC/IEEE 29119-5:2024**:
@@ -113,4 +114,13 @@ Berikut alur kerja pengujian QA kelompok kami dari tahap eksplorasi, perancangan
   2. **Prioritas 2 (Penting, 2–4 Minggu):** Aktifkan *cache* 15–30 detik & ringkas tampilan awal `/booking` menjadi 3–5 hari (temuan **Grafana k6**), perbaiki tombol *"Ambil slot ini"* di Beranda (`DEF-02`), serta lengkapi petunjuk 10–13 digit & pesan error spesifik per kolom (`DEF-04`, `DEF-05` — **ISO 40500**).
   3. **Prioritas 3 (Pelengkap, Menyusul):** Tambah *tooltip* nama panjang di tabel jadwal (`DEF-06`), seragamkan istilah *"Lapangan Standar BWF (Internasional)"*, dan terangkan warna teks bawah Beranda (`DEF-07`).
 
-> *Catatan: `README.md` ini adalah versi progres Hari 1–9 (Bab I–VI tuntas) dan akan diperbarui kembali saat finalisasi proyek pada Hari 12.*
+### Ringkasan Referensi Jurnal Ilmiah Terakreditasi (SINTA 2–3) — Bab II.4
+- **6 Jurnal Nasional Terverifikasi Crossref & SINTA (2024–2026):**
+  1. **Ismiati, Aditiawan, & Nurlaili (2024)** — *JUTIF* (**SINTA 2**, `10.52436/1.jutif.2024.5.4.1944`): Pengujian *Black Box* dengan *Equivalence Partitioning* pada formulir web (tingkat efektivitas 87,67%).
+  2. **Putri & Susanto (2024)** — *Sinkron* (**SINTA 3**, `10.33395/sinkron.v8i2.13589`): Pengujian *Black Box* dengan *Boundary Value Analysis* & uji kelayakan website (kelayakan 83,33%, 5 bug ditemukan).
+  3. **Alkhairi, Alkadri, & Utami (2024)** — *JIPI* (**SINTA 3**, `10.29100/jipi.v9i4.5626`): Pengujian alur lengkap pengguna (*End-to-End / Use Case Testing*) pada aplikasi web sistem informasi.
+  4. **Prasetyo & Setiani (2025)** — *JIPI* (**SINTA 3**, `10.29100/jipi.v10i1.5760`): Perbandingan Selenium, **Cypress**, & Playwright — **Cypress** menempati peringkat terbaik karena paling cepat dan efisien.
+  5. **Amartharizqi, Akbar, & Aditiawan (2026)** — *JIPI* (**SINTA 3**, `10.29100/jipi.v11i2.8156`): Uji beban (*Load Testing*) aplikasi web **Laravel** memakai **k6** (jumlah permintaan per detik/RPS, waktu tanggap, CPU, & memori).
+  6. **Suryasih, Pratiwi, & Pradnyana (2026)** — *Sistemasi* (**SINTA 3**, `10.32520/stmsi.v15i4.5824`): Pengecekan kemudahan akses website di Indonesia berbasis **WCAG 2.2** (*ISO/IEC 40500:2025*), termasuk masalah kontras teks redup.
+
+> *Catatan: `README.md` ini adalah versi progres Hari 1–10 (Bab I–VI & Kajian Jurnal SINTA Bab II.4 tuntas) dan akan diperbarui kembali saat finalisasi proyek pada Hari 12.*
